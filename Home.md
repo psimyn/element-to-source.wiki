@@ -1,0 +1,1 @@
+Vue has outputSourceRange from https://github.com/vuejs/vue/pull/7127/files
